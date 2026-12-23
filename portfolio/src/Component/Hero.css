@@ -1,8 +1,9 @@
+
 .Hero {
     width: 100%;
-    min-height: 100vh;
+    height: 90vh;
     box-sizing: border-box;
-    padding: 8vh 5vw;
+    padding: 6vh 5vw;
     font-family: "font1";
     position: relative;
 }
@@ -190,7 +191,7 @@
 @media (max-width: 900px) {
 
     .Hero {
-        padding: 7vh 6vw;
+        padding: 5vh 6vw;
     }
 
     .Eyelines {
@@ -211,8 +212,8 @@
 @media (max-width: 600px) {
 
     .Hero {
-        min-height: 100svh;
-        padding: 6vh 6vw;
+        min-height: 95svh;
+        padding: 4vh 6vw;
     }
 
     .Eyelines {
@@ -230,9 +231,9 @@
 
         max-width: 100%;
 
-        font-size: clamp(1rem, 4.5vw, 1.3rem);
+        font-size: clamp(0.9rem, 4.6vw, 1.2rem);
 
-        line-height: 1.55;
+        line-height: 1.5;
     }
 
     .Contact_button {
@@ -256,12 +257,13 @@
 
     .strokeWrapper {
         margin-top: 5vh;
+        margin-bottom: 1vh;
         gap: 8px;
     }
 
     .smallBox {
-        width: 7px;
-        height: 7px;
+        width: 6px;
+        height: 6px;
     }
 
     .strokeText {

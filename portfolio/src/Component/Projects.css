@@ -1,5 +1,5 @@
 .Projects {
-    padding: 12vh 5vw;
+    padding: 8vh 5vw;
     box-sizing: border-box;
     background-color: #E9E8D5;
 }
@@ -7,13 +7,22 @@
 
 .ProjectsHeader {
 
-    margin-bottom: 8vh;
+    margin-bottom: 5vh;
+   
 }
 .AboutSection p{
-    font-size: 1.5rem;
+    font-size: clamp(1rem, 3vw, 2rem);
     font-family: "font1";
-}
+    font-weight: 800;
 
+    
+}
+ .AboutSection .AboutBox{
+     height: 1.5vh;
+    width: 0.7vw;
+    background-color: #8A3534;
+
+}
 
 
 .ProjectList {
@@ -197,11 +206,16 @@
     .Projects {
         padding: 8vh 6vw;
     }
-    .AboutBox{
-        margin-bottom: 3vh;
-      
+    .AboutSection .AboutBox{
+        height: 1vh;
+        width: 1.8vw;
+        margin-bottom: 0.3vh;
     }
 
+
+    .AboutSection p{
+        font-size: 1.5rem;
+    }
     .ProjectList {
         gap: 8vh;
     }

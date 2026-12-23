@@ -18,7 +18,7 @@ export default function Home({ setLoading }) {
     function startCounting() {
       let start = 0;
       const interval = setInterval(() => {
-        start += 10;
+        start += 30;
         if (start >= 100) {
           setCount(100);
           clearInterval(interval);
@@ -39,22 +39,22 @@ export default function Home({ setLoading }) {
       return hCenter - center;
     });
 
-    const tl = gsap.timeline({ delay: 0.4 });
+    const tl = gsap.timeline({ delay: 0.2 });
 
   
     tl.fromTo(
       lettersRef.current,
       { opacity: 0, y: 15 },
-      { opacity: 1, y: 0, duration: 0.5, ease: "power2.out", stagger: 0.04 }
+      { opacity: 1, y: 0, duration: 0.3, ease: "power2.out", stagger: 0.04 }
     )
-      .to({}, { duration: 0.6 }) 
+      .to({}, { duration: 0.3 }) 
 
   
       .to(lettersRef.current, {
         x: (i) => deltas[i],
         scale: 0.25,
         opacity: 0,
-        duration: 0.85,
+        duration: 0.55,
         ease: "power2.in",
         stagger: { each: 0.035, from: CONVERGE_INDEX },
       })

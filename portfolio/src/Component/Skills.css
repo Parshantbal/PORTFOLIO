@@ -1,18 +1,10 @@
-.SkillsPinWrapper {
-    position: relative;
-    width: 100%;
-    height: 200vh;
-    margin: 0;
-    padding: 0;
-}
-
 .Skills {
     width: 100%;
-    height: 100vh;
-    min-height: 100vh;
-    padding: 5vh 5vw;
+    height: 90vh;
+    min-height: 80vh;
+    padding: 4vh 5vw;
     box-sizing: border-box;
-    background-color: #0B0F14;
+    background-color: #E9E8D5;
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -25,15 +17,15 @@
 
 .SkillsHeader {
     width: 100%;
-    margin-bottom: 5vh;
+    margin-bottom: 8vh;
     flex-shrink: 0;
 }
 
 .SkillsHeader p {
     margin: 0;
-    color: #E9E8D5;
+    color: #000;
     font-family: "font1";
-    font-size: 2rem;
+     font-size: clamp(1rem, 3vw, 2rem);
     font-weight: 700;
 }
 
@@ -43,13 +35,12 @@
     gap: 10px;
 }
 
-.AboutBox {
-    width: 8px;
-    height: 8px;
-    border: 1px solid #8A3534;
+
+
+.AboutBox1{
+    height: 1.3vh;
+    width: 0.7vw;
     background-color: #8A3534;
-    display: block;
-    flex-shrink: 0;
 }
 
 .SkillGrid {
@@ -68,17 +59,12 @@
     flex-shrink: 0;
     border-radius: 999px;
     overflow: hidden;
-    background:
-        linear-gradient(
-            180deg,
-            rgba(255, 255, 255, 0.06),
-            rgba(255, 255, 255, 0.015)
-        );
+    background: #8A3534;
 
-    border: 1px solid rgba(233, 232, 213, 0.14);
+    border: 1px solid #000;
 
     box-shadow:
-        0 10px 25px rgba(0, 0, 0, 0.45),
+        0 10px 25px rgba(0, 0, 0, 0.25),
         inset 0 1px 0 rgba(255, 255, 255, 0.06);
 
     transition:
@@ -93,7 +79,7 @@
     border-color: var(--glow-color);
 
     box-shadow:
-        0 15px 30px rgba(0, 0, 0, 0.5),
+        0 15px 30px rgba(0, 0, 0, 0.35),
 
         0 0 18px 3px
         color-mix(
@@ -204,14 +190,7 @@
     }
 }
 
-/* =========================
-   MOBILE — pinning removed entirely. The double-scroll
-   (outer pin + inner overflow) was fighting itself and
-   leaking the next section's background through during the
-   transition. Cards are already compact, so normal document
-   flow fits everything cleanly with a single, predictable
-   scroll — no pin, no inner scrollbar.
-========================= */
+
 @media (max-width: 768px) {
 
     .SkillsPinWrapper {
@@ -221,15 +200,15 @@
     .Skills {
         position: static;
         height: auto;
-        min-height: 100svh;
+        min-height: 90svh;
         overflow: visible;
 
-        padding: 6vh 6vw;
+        padding:  6vw;
         justify-content: center;
     }
 
     .SkillsHeader {
-        margin-bottom: 4vh;
+        margin-bottom: 9vh;
         flex-shrink: 0;
     }
 
@@ -241,7 +220,6 @@
         width: 7px;
         height: 7px;
         background-color: #8A3534;
-        
     }
 
     .SkillGrid {

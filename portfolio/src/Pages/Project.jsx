@@ -1,11 +1,13 @@
 import React from 'react'
-import ScrollReveal from '../Component/ScrollReveal'
+import About from '../Component/About'
 import Projects from '../Component/Projects'
 
 const Project = () => {
   return (
     <div>
-      <ScrollReveal/>
+
+      <About/>
+
 
         <Projects/>
       

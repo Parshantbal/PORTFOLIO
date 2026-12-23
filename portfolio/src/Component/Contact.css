@@ -1,81 +1,52 @@
 .Contact {
     min-height: 100vh;
     box-sizing: border-box;
-
-    background-color: #0B0F14;
-  
+    background-color: #E9E8D5;
     padding: 6vh 5vw;
-
     display: flex;
     align-items: flex-start;
-
     overflow: hidden;
 }
 
-
-
 .ContactGrid {
     width: 100%;
-
     display: grid;
-
     grid-template-columns: 1fr 1fr;
-
     gap: 5vw;
-
     align-items: start;
 }
 
-
-
 .Contact .ContactBigHeading {
     font-family: "font1";
-
     font-size: clamp(3rem, 8vw, 7rem);
-
     line-height: 0.95;
-
     font-weight: 900;
-
     margin: 0 0 5vh 0;
-
-    color: #FFFFFF !important;
-
-    -webkit-text-fill-color: #FFFFFF !important;
+    color: #8A3534 !important;
+    -webkit-text-fill-color: #8A3534 !important;
 }
+
+/* ---------- Social icons ---------- */
 
 .ContactIcons {
     display: flex;
-
     gap: 14px;
-
     flex-wrap: wrap;
 }
 
 .ContactIconBtn {
     position: relative;
-
     width: 46px;
     height: 46px;
-
     display: flex;
-
     align-items: center;
-
     justify-content: center;
-
-    background-color: rgba(233, 232, 213, 0.06);
-
-    border: 1.5px solid rgba(233, 232, 213, 0.25);
-
+    background-color: transparent;
+    border: 2px solid #8A3534;
     border-radius: 50%;
-
-    color: #E9E8D5;
-
+    color: #000;
     text-decoration: none;
-
     overflow: hidden;
-
     transition:
         transform 0.25s ease,
         background-color 0.25s ease,
@@ -85,81 +56,61 @@
 
 .ContactIconBtn:hover {
     transform: translateY(-3px);
-
-    background-color: #E9E8D5;
-
-    border-color: #E9E8D5;
-
+    background-color: #fff;
+    border-color: var(--brand-color);
     color: var(--brand-color);
 }
 
 .ContactIconSvg {
     width: 18px;
-
     height: 18px;
-
     display: flex;
 }
 
-
+/* ---------- Form ---------- */
 
 .ContactForm {
     display: flex;
-
     flex-direction: column;
-
     margin-top: 25vh;
-
     gap: 20px;
 }
 
 .ContactFormRow {
     display: grid;
-
     grid-template-columns: 1fr 1fr;
-
     gap: 20px;
 }
 
 .ContactForm input,
 .ContactForm textarea {
     width: 100%;
-
     box-sizing: border-box;
-
-    font-family: "font2";
-
-    font-size: 0.95rem;
-
-    color: #E9E8D5;
-
-    background-color: rgba(233, 232, 213, 0.06);
-
-    border: 1.5px solid rgba(233, 232, 213, 0.18);
-
+    font-family: "font1";
+    font-size: 1rem;
+    color: #8A3534;
+    background-color: #E9E8D5;;
+    border: 2px solid #8A3534;
     border-radius: 14px;
-
     padding: 16px 18px;
-
     outline: none;
-
     resize: none;
-
+    box-shadow: 0 4px 12px rgba(138, 53, 52, 0.12);
     transition:
         border-color 0.25s ease,
-        background-color 0.25s ease;
+        box-shadow 0.25s ease;
 }
 
 .ContactForm input::placeholder,
 .ContactForm textarea::placeholder {
-    color: #8894a3;
+    color: #8A3534;
+    opacity: 0.6;
 }
 
 .ContactForm input:focus,
 .ContactForm textarea:focus {
     border-color: #8A3534;
-
-    background-color: rgba(233, 232, 213, 0.1);
+    box-shadow: 0 0 0 4px rgba(138, 53, 52, 0.25);
 }
 
 .ContactForm textarea {
@@ -168,73 +119,59 @@
 
 .ContactSubmitBtn {
     width: 100%;
-
     padding: 16px 0;
-
-    background-color: #E9E8D5;
-
-    color: #0B0F14;
-
-    border: none;
-
+    background-color: #8A3534;
+    color: #E9E8D5;                         /* pehle dark tha, maroon par dikhta nahi tha */
+    border: 2px solid #8A3534;
     border-radius: 999px;
-
     font-family: "font1";
-
     font-size: 1rem;
-
     font-weight: 700;
-
     cursor: pointer;
-
     transition:
         transform 0.2s ease,
-        background-color 0.2s ease;
+        background-color 0.2s ease,
+        color 0.2s ease;
 }
 
 .ContactSubmitBtn:hover:not(:disabled) {
-    background-color: #ffffff;
-
+    background-color: #000;
+    border-color: #000;
+    color: #E9E8D5;
     transform: translateY(-2px);
 }
 
 .ContactSubmitBtn:disabled {
     opacity: 0.7;
-
     cursor: not-allowed;
 }
 
 .FormStatus {
     font-family: "font2";
-
-    font-size: 0.85rem;
-
+    font-size: 0.9rem;
+    font-weight: 600;
     margin: 0;
 }
 
 .FormStatus--sent {
-    color: #6fbd8a;
+    color: #1f7a3d;
 }
 
 .FormStatus--error {
-    color: #e08a88;
+    color: #b3261e;
 }
 
-
+/* ---------- Responsive ---------- */
 
 @media (max-width: 1024px) {
-
     .Contact {
         min-height: 100vh;
-
         overflow: visible;
-
         padding: 8vh 6vw;
     }
 
     .ContactGrid {
         grid-template-columns: 1fr;
-
         gap: 5vh;
     }
 
@@ -243,27 +180,22 @@
     }
 }
 
-
 @media (max-width: 768px) {
-
     .Contact {
         padding: 7vh 5vw;
     }
 
     .ContactGrid {
         grid-template-columns: 1fr;
-
         gap: 4vh;
     }
 
     .Contact .ContactBigHeading {
-        font-size: 	clamp(3rem, 13vw, 4.5rem);
-
+        font-size: clamp(3rem, 13vw, 4.5rem);
         line-height: 1;
-
         margin-bottom: 3vh;
     }
-   
+
     .ContactIconBtn {
         width: 42px;
         height: 42px;
@@ -276,23 +208,19 @@
 
     .ContactForm {
         margin-top: 0;
-
         width: 100%;
-
         gap: 16px;
     }
 
     .ContactFormRow {
         grid-template-columns: 1fr;
-
         gap: 16px;
     }
 
     .ContactForm input,
     .ContactForm textarea {
         padding: 14px 16px;
-
-        font-size: 0.9rem;
+        font-size: 0.95rem;
     }
 
     .ContactForm textarea {
@@ -301,21 +229,17 @@
 
     .ContactSubmitBtn {
         padding: 14px 0;
-
         font-size: 0.95rem;
     }
 }
 
-
-
 @media (max-width: 480px) {
-
     .Contact {
         padding: 6vh 5vw;
     }
 
     .Contact .ContactBigHeading {
-      font-size:clamp(2.6rem, 15vw, 3.5rem);	
+        font-size: clamp(2.6rem, 15vw, 3.5rem);
     }
 
     .ContactIcons {
@@ -329,7 +253,7 @@
 
     .ContactForm input,
     .ContactForm textarea {
-        font-size: 0.85rem;
+        font-size: 0.9rem;
     }
 
     .ContactSubmitBtn {
@@ -337,12 +261,9 @@
     }
 }
 
-
-
 @media (max-width: 360px) {
-
     .Contact .ContactBigHeading {
-        font-size:clamp(2.4rem, 16vw, 3rem);
+        font-size: clamp(2.4rem, 16vw, 3rem);
     }
 
     .ContactIconBtn {
@@ -354,4 +275,4 @@
         width: 14px;
         height: 14px;
     }
-}
+} 

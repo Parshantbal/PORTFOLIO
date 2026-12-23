@@ -15,7 +15,7 @@ body {
 .brand {
     display: flex;
     align-items: center;
-    gap: 12px;
+    gap: 9px;
 }
 
 .logo {
@@ -75,6 +75,7 @@ body {
     color: #E9E8D5;
     white-space: nowrap;
 }
+
 .allAbout a {
     position: relative;
     text-decoration: none;
@@ -97,6 +98,7 @@ body {
 .allAbout a:hover::after {
     width: 100%;
 }
+
 .Resumebtn:hover {
     background-color: #72302c;
     transform: scale(1.05);
@@ -126,8 +128,8 @@ body {
     flex-direction: column;
     justify-content: center;
     gap: 5px;
-    width: 34px;
-    height: 34px;
+    width: 30px;
+    height: 30px;
     padding: 0;
     margin-right: 6vw;
     background: transparent;
@@ -241,29 +243,30 @@ body {
     z-index: 90;
 }
 
-/* =========================
-   MOBILE RESPONSIVE — swap horizontal links for hamburger
-========================= */
+
 @media (max-width: 768px) {
     .allAbout {
         display: none;
     }
 
     .hamburger {
+
+        width: 25px;
+        height: 25px;
         display: flex;
     }
 
     .logo {
         margin: 0;
         margin-left: 6vw;
-        height: 32px;
-        width: 32px;
-        font-size: 1.05rem;
+        height: 26px;
+        width: 26px;
+        font-size: 0.8rem;
     }
 
     .logoName {
         margin: 0;
-        font-size: 1.15rem;
+        font-size: 0.9rem;
     }
 
     .brand {

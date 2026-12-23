@@ -2,7 +2,7 @@ import React, { useEffect } from 'react'
 import { useLocation } from 'react-router-dom'
 import Navbar from '../Component/Navbar'
 import Hero from '../Component/Hero'
-import TechMarquee from '../Component/TechMarquee'
+
 import Project from './Project'
 import Skills from '../Component/Skills'
 import Contact from '../Component/Contact'
@@ -38,7 +38,7 @@ const MainPage = () => {
     <div>
       <Navbar/>
       <Hero/>
-      <TechMarquee/>
+    
       <Project/>
       <Skills/>
       <Contact/>

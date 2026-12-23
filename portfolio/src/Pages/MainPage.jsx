@@ -4,9 +4,10 @@ import Navbar from '../Component/Navbar'
 import Hero from '../Component/Hero'
 
 import Project from './Project'
-import Skills from '../Component/Skills'
+
 import Contact from '../Component/Contact'
 import Footer from '../Component/Footer'
+import SkillsCarousel from '../Component/SkillsCarousel'
 
 const MainPage = () => {
   const location = useLocation();
@@ -40,7 +41,7 @@ const MainPage = () => {
       <Hero/>
     
       <Project/>
-      <Skills/>
+      <SkillsCarousel/>
       <Contact/>
       <Footer/>
     </div>

@@ -46,7 +46,7 @@ const Projects = () => {
         const image = card.querySelector(".ProjectImg");
         const content = card.querySelectorAll(".ProjectReveal");
 
-       
+
         gsap.fromTo(
           image,
           { clipPath: "inset(0 100% 0 0)" },
@@ -61,7 +61,7 @@ const Projects = () => {
           }
         );
 
-       
+
         gsap.fromTo(
           content,
           { y: 40, opacity: 0 },
@@ -87,11 +87,11 @@ const Projects = () => {
   return (
     <section className="Projects" id="projects" ref={sectionRef}>
       <div className="ProjectsHeader">
-        <div className="AboutSection">
-          <span className="AboutBox"></span>
+        <div className="ProjectsHeader2">
+          <div className="AboutBox"></div>
           <p>PROJECTS</p>
         </div>
-       
+
       </div>
 
       <div className="ProjectList">
